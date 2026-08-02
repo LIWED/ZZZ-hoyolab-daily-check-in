@@ -1,0 +1,9 @@
+Metadata-Version: 2.1
+Name: zzz-local-checkin
+Version: 0.1.0
+Summary: Local HoYoLAB Zenless Zone Zero daily check-in helper
+Requires-Python: >=3.8
+Requires-Dist: requests<3,>=2.32
+Requires-Dist: playwright<1.49,>=1.48
+Provides-Extra: test
+Requires-Dist: pytest>=6; extra == "test"

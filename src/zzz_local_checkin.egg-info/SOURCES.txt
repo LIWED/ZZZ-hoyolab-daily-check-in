@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/zzz_checkin/__init__.py
+src/zzz_checkin/browser_session.py
+src/zzz_checkin/checkin.py
+src/zzz_checkin/cli.py
+src/zzz_checkin/credentials.py
+src/zzz_local_checkin.egg-info/PKG-INFO
+src/zzz_local_checkin.egg-info/SOURCES.txt
+src/zzz_local_checkin.egg-info/dependency_links.txt
+src/zzz_local_checkin.egg-info/requires.txt
+src/zzz_local_checkin.egg-info/top_level.txt
+tests/test_browser_session.py
+tests/test_checkin.py
+tests/test_cli.py
+tests/test_credentials.py

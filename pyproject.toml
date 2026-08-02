@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zzz-local-checkin"
+version = "0.1.0"
+description = "Local HoYoLAB Zenless Zone Zero daily check-in helper"
+requires-python = ">=3.8"
+dependencies = ["requests>=2.32,<3", "playwright>=1.48,<1.49"]
+
+[project.optional-dependencies]
+test = ["pytest>=6"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

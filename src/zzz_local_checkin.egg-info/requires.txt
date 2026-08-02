@@ -1,0 +1,5 @@
+requests<3,>=2.32
+playwright<1.49,>=1.48
+
+[test]
+pytest>=6
